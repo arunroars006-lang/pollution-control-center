@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+
+    /* ── Buttons ──────────────────────────────────────── */
+    .btn {
+        @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed;
+    }
+    .btn-primary   { @apply btn bg-blue-600 text-white hover:bg-blue-700 focus:ring-blue-500 shadow-sm; }
+    .btn-secondary { @apply btn bg-white text-gray-700 border border-gray-300 hover:bg-gray-50 focus:ring-gray-400 shadow-sm; }
+    .btn-danger    { @apply btn bg-red-600 text-white hover:bg-red-700 focus:ring-red-500 shadow-sm; }
+    .btn-warning   { @apply btn bg-amber-500 text-white hover:bg-amber-600 focus:ring-amber-400 shadow-sm; }
+    .btn-success   { @apply btn bg-green-600 text-white hover:bg-green-700 focus:ring-green-500 shadow-sm; }
+    .btn-ghost     { @apply btn bg-white/20 text-white hover:bg-white/30 border border-white/30; }
+    .btn-sm        { @apply px-3 py-1.5 text-xs; }
+    .btn-lg        { @apply px-6 py-3 text-base; }
+
+    /* ── Form inputs ──────────────────────────────────── */
+    .form-label { @apply block text-sm font-semibold text-gray-700 mb-1.5; }
+    .form-input {
+        @apply block w-full rounded-xl border-gray-300 shadow-sm text-sm
+               focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20
+               placeholder:text-gray-400 py-2.5 px-3.5;
+    }
+    .form-select {
+        @apply block w-full rounded-xl border-gray-300 shadow-sm text-sm
+               focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 py-2.5 px-3.5;
+    }
+    .form-textarea {
+        @apply block w-full rounded-xl border-gray-300 shadow-sm text-sm
+               focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20
+               placeholder:text-gray-400 py-2.5 px-3.5 resize-none;
+    }
+    .form-error  { @apply text-red-600 text-xs mt-1.5 flex items-center gap-1; }
+    .form-hint   { @apply text-gray-400 text-xs mt-1.5; }
+
+    /* ── Cards ────────────────────────────────────────── */
+    .card         { @apply bg-white rounded-2xl shadow-sm border border-gray-100; }
+    .card-header  { @apply px-6 py-4 border-b border-gray-100 flex items-center justify-between; }
+    .card-body    { @apply p-6; }
+    .card-footer  { @apply px-6 py-4 border-t border-gray-100 bg-gray-50/50 rounded-b-2xl; }
+
+    /* Section card with colored left border accent */
+    .section-card { @apply card border-l-4; }
+    .section-card-blue   { @apply section-card border-l-blue-500; }
+    .section-card-purple { @apply section-card border-l-purple-500; }
+    .section-card-teal   { @apply section-card border-l-teal-500; }
+    .section-card-indigo { @apply section-card border-l-indigo-500; }
+    .section-card-orange { @apply section-card border-l-orange-500; }
+    .section-card-red    { @apply section-card border-l-red-500; }
+
+    /* ── Stat cards ───────────────────────────────────── */
+    .stat-card { @apply card p-5 flex items-center gap-4; }
+    .stat-icon { @apply w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0; }
+
+    /* ── Badges ───────────────────────────────────────── */
+    .badge        { @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold; }
+    .badge-green  { @apply badge bg-green-100 text-green-800; }
+    .badge-red    { @apply badge bg-red-100 text-red-800; }
+    .badge-blue   { @apply badge bg-blue-100 text-blue-800; }
+    .badge-gray   { @apply badge bg-gray-100 text-gray-700; }
+    .badge-purple { @apply badge bg-purple-100 text-purple-800; }
+    .badge-amber  { @apply badge bg-amber-100 text-amber-800; }
+    .badge-teal   { @apply badge bg-teal-100 text-teal-800; }
+    .badge-indigo { @apply badge bg-indigo-100 text-indigo-800; }
+    .badge-orange { @apply badge bg-orange-100 text-orange-800; }
+
+    /* ── Table ────────────────────────────────────────── */
+    .table-wrapper { @apply overflow-x-auto; }
+    .data-table    { @apply min-w-full divide-y divide-gray-100 text-sm; }
+    .data-table thead tr { @apply bg-gray-50; }
+    .data-table thead th {
+        @apply px-5 py-3.5 text-left text-xs font-bold text-gray-500 uppercase tracking-wider;
+    }
+    .data-table tbody td { @apply px-5 py-4 text-gray-700; }
+    .data-table tbody tr { @apply border-b border-gray-50 hover:bg-blue-50/30 transition-colors; }
+    .data-table tbody tr:last-child { @apply border-0; }
+
+    /* ── Page Hero Header ─────────────────────────────── */
+    .page-hero {
+        @apply rounded-2xl p-7 mb-6 relative overflow-hidden;
+    }
+    .page-hero-blue   { @apply page-hero bg-gradient-to-br from-blue-600 via-blue-700 to-blue-800; }
+    .page-hero-purple { @apply page-hero bg-gradient-to-br from-purple-600 via-purple-700 to-purple-800; }
+    .page-hero-teal   { @apply page-hero bg-gradient-to-br from-teal-600 via-teal-700 to-teal-800; }
+    .page-hero-indigo { @apply page-hero bg-gradient-to-br from-indigo-600 via-indigo-700 to-indigo-800; }
+    .page-hero-orange { @apply page-hero bg-gradient-to-br from-orange-500 via-orange-600 to-orange-700; }
+
+    .hero-title       { @apply text-2xl font-bold text-white mt-1; }
+    .hero-subtitle    { @apply text-sm mt-1.5 opacity-80 text-white; }
+    .hero-breadcrumb  { @apply flex items-center gap-1.5 text-xs opacity-60 text-white; }
+
+    /* Info sidebar used on form pages */
+    .info-sidebar     { @apply space-y-4; }
+    .info-box         { @apply card p-5; }
+    .info-box-title   { @apply text-sm font-bold text-gray-800 mb-3 flex items-center gap-2; }
+
+    /* ── Toggle switch ────────────────────────────────── */
+    .toggle-wrap  { @apply flex items-center justify-between p-4 rounded-xl bg-gray-50 border border-gray-200; }
+    .toggle-label { @apply flex flex-col; }
+    .toggle-title { @apply text-sm font-semibold text-gray-900; }
+    .toggle-desc  { @apply text-xs text-gray-500 mt-0.5; }
+
+    /* ── Avatar ───────────────────────────────────────── */
+    .avatar     { @apply rounded-full flex items-center justify-center font-bold text-white flex-shrink-0; }
+    .avatar-sm  { @apply avatar w-8 h-8 text-xs; }
+    .avatar-md  { @apply avatar w-10 h-10 text-sm; }
+    .avatar-lg  { @apply avatar w-14 h-14 text-lg; }
+    .avatar-xl  { @apply avatar w-20 h-20 text-2xl; }
+}
