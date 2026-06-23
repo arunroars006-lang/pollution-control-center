@@ -16,7 +16,7 @@ use App\Modules\PagePermission\Controllers\PagePermissionController;
 use App\Modules\Role\Controllers\RoleController;
 use App\Modules\User\Controllers\UserController;
 use App\Modules\UserCenter\Controllers\UserCenterController;
-use Illuminate\Support\Facades\Route;
+use Illuminate\Support\Facades\Route; 
 
 /*
 |--------------------------------------------------------------------------
